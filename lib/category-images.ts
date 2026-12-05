@@ -1,3 +1,4 @@
+// Thumbnail shown beside each menu category, keyed by the section id used in app/page.tsx.
 export const categoryImages: Record<string, string> = {
   'appetizers': '/images/categories/appetizers.webp',
   'cafe-extras': '/images/categories/cafe-extras.webp',
